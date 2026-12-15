@@ -1,0 +1,20 @@
+algorithme:phrase
+variables:longueur, mots, voyelles:entier
+c:caractere
+DEBUT
+Longueur:= 0
+Mots:= 1
+voyelles:= 0
+lire c
+tant que c different de '.' faire
+longueur:= longueur + 1
+si c=' 'alors
+Mots:= mots + 1
+sinon si c='a' ou c='e' ou c='i' ou c='o' ou c='u' ou c='A' ou c='E' ou c='I' ou c='O' ou c='U' alors
+voyelles:= voyelles + 1
+fin si
+lire c
+fin tant que
+ecrire "longueur: ", longueur
+ecrire "mots: ", mots
+ecrire "voyelles: ", voyelles
